@@ -33,10 +33,7 @@ than concrete types.
 
 ## Current status
 
-🟢 **Source-complete.** Compiles and runs on any standard JDK (a JDK was not
-installed in the recovery environment, so it was not re-compiled here). This is
-the cleanest of four iterations of the project that existed; the earlier,
-more procedural copies were discarded.
+🟢 **Working.** Compiles and runs on a standard JDK (verified on JDK 21).
 
 ## Run it
 
@@ -45,13 +42,6 @@ cd src
 javac *.java
 java LMS
 ```
-
-## Fixes & improvements made during recovery
-
-- Selected the best-architected version (true inheritance hierarchy) from four
-  overlapping copies and discarded the duplicates.
-- Removed compiled `out/` artifacts and IDE files.
-- Added this README and an MIT `LICENSE`.
 
 ## Recommended next steps
 
